@@ -1,6 +1,16 @@
 - Use Context7 automatically for code generation, setup or configuration steps, and
   library or API documentation. Resolve the library id and fetch the docs without being asked.
 
+- whenever you run tests, show me the results in a separate terminal.
+
+- Don't ever change a unit test implementation to make it pass unless you tell me first.
+
+## README (keep current)
+
+- Keep `README.md` in sync with the project as work progresses: whenever a change affects setup, scripts,
+  data model, endpoints, project structure, design decisions or roadmap status, update the relevant README
+  section in the same response. Don't document features that aren't implemented yet except in the Roadmap.
+
 ## Chat history log (always on, silent)
 
 - At the start of each session, read `.chat-history/log.md` (if it exists) for context from previous sessions.
