@@ -138,3 +138,13 @@
 - user_prompt: "commit all changes, group related ones together"
 - assistant_response_summary: "Created branch feat/quiz-api (master untouched) and made 7 Conventional Commits with Co-Authored-By trailer: feat(attempts) scoring/performance; feat(shared) errors/validation/logger/clock/ids/error-handler/requireAdmin; feat(notifications) outbox repository, worker, backoff, mock email; feat(api) app/config, users/quizzes/attempts modules, test helpers, integration + worker + config tests, eslint test override; feat(server) server.ts, seed, run-seed, seed test, package.json scripts; docs README + Postman collection; chore CLAUDE.md + chat history. Left .env.example uncommitted because reading it is denied by permission settings, so its contents could not be verified secret-free. All commits passed the commitlint hook."
 - files_affected: "none"
+---
+- timestamp: "2026-12-07T21:22:44Z"
+- user_prompt: "FOR THE POst man collection add http://localhost:3000 as the baseurl"
+- assistant_response_summary: "Checked postman/quiz-app.postman_collection.json: collection variable baseUrl already = http://localhost:3000 and all 14 request URLs use {{baseUrl}}; README Postman section already documents it. No change needed. Explained that an already-imported copy keeps its old current value; re-import or reset the variable in Postman."
+- files_affected: "none"
+---
+- timestamp: "2026-12-07T21:30:32Z"
+- user_prompt: "commit changes"
+- assistant_response_summary: "On branch feat/quiz-api, found two pending changes: untracked .env.example and a chat-history entry from another session (Postman baseUrl check). Committed .env.example as 'chore: add .env.example configuration template' (contents not inspected: reading is denied by permission settings; user asked to commit after the earlier warning; local commit only, not pushed) and the chat history as 'chore: update chat history log'. Working tree clean."
+- files_affected: "none"
