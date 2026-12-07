@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm:*)",
+      "Bash(npx:*)",
+      "Bash(node:*)",
+      "Bash(git:*)",
+      "mcp__context7",
+      "mcp__sqlite__db_info",
+      "mcp__sqlite__list_tables",
+      "mcp__sqlite__get_table_schema",
+      "mcp__sqlite__read_records"
+    ],
+    "ask": ["mcp__sqlite__query"],
+    "deny": [
+      "mcp__sqlite__create_record",
+      "mcp__sqlite__update_records",
+      "mcp__sqlite__delete_records",
+      "Read(./.env)",
+      "Read(./.env.*)"
+    ]
+  }
+}
